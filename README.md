@@ -1,16 +1,20 @@
-# React + Vite
+# websitegit
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Dalton Short's personal portfolio site — React 19 + Vite, Firebase (Google auth + Firestore), EmailJS contact form.
 
-Currently, two official plugins are available:
+Live: https://daltonshort.github.io/websitegit/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Develop
 
-## React Compiler
+```bash
+npm install
+npm run dev     # http://localhost:5173/websitegit/
+npm run lint
+npm run build
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Deploy
 
-## Expanding the ESLint configuration
+Pushing to `main` runs `.github/workflows/deploy.yml`, which lints, builds and publishes `dist/` to the `gh-pages` branch (GitHub Pages source). Pull requests run lint + build only. `npm run deploy` still works for a manual deploy.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Deep links (e.g. `/websitegit/projects`) work via `public/404.html`, which redirects to the app, and a small script in `index.html` that restores the path.

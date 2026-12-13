@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { db } from "./firebase";
 import { collection, getDocs, addDoc, deleteDoc, doc } from "firebase/firestore";
-import { getStorage } from "firebase/storage";
 
 function ProjectsAdmin() {
   const [projects, setProjects] = useState([]);

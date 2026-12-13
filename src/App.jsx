@@ -20,12 +20,10 @@ const ADMIN_EMAIL = "daltonshort2001@gmail.com";
 function Navbar() {
   const location = useLocation();
   const [isAdmin, setIsAdmin] = useState(false);
-  const [userEmail, setUserEmail] = useState(null);
 
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, (user) => {
       setIsAdmin(user && user.email === ADMIN_EMAIL);
-      setUserEmail(user ? user.email : null);
     });
     return () => unsubscribe();
   }, []);
