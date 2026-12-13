@@ -13,6 +13,20 @@ npm run lint
 npm run build
 ```
 
+## Content
+
+- Built-in projects, skills and timeline live in `src/data/projects.js` and `src/data/profile.js`. Edit those files to change site content.
+- Projects added from the admin page (Firestore `projects` collection) are shown after the built-in list; items in `miscellaneous` power the Miscellaneous page.
+
+## Firestore security
+
+`firestore.rules` allows public reads of `projects` and `miscellaneous` and limits writes to the verified admin Google account. Deploy it with:
+
+```bash
+npx firebase-tools login
+npx firebase-tools deploy --only firestore:rules
+```
+
 ## Deploy
 
 Pushing to `main` runs `.github/workflows/deploy.yml`, which lints, builds and publishes `dist/` to the `gh-pages` branch (GitHub Pages source). Pull requests run lint + build only. `npm run deploy` still works for a manual deploy.

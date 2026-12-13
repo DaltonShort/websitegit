@@ -1,7 +1,4 @@
-// Firebase configuration and initialization for Google Auth
-import { initializeApp } from "firebase/app";
-import { getAuth, GoogleAuthProvider } from "firebase/auth";
-import { getFirestore } from "firebase/firestore";
+import { initializeApp } from 'firebase/app';
 
 const firebaseConfig = {
   apiKey: "AIzaSyA5KrnNmmx_IG_-CqFXQOHoavW5TGaU-Ls",
@@ -13,9 +10,4 @@ const firebaseConfig = {
   measurementId: "G-RL9L9LEG13"
 };
 
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-const provider = new GoogleAuthProvider();
-const db = getFirestore(app);
-
-export { auth, provider, db };
+export const app = initializeApp(firebaseConfig);
