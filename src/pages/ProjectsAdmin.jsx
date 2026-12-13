@@ -4,7 +4,7 @@ import { addItem, deleteItem, fetchCollection } from '../db';
 const empty = { title: '', description: '', link: '', github: '', imageUrl: '', tags: '' };
 const fields = [
   { name: 'title', label: 'Title', required: true },
-  { name: 'description', label: 'Description', required: true, textarea: true },
+  { name: 'description', label: 'Description', textarea: true },
   { name: 'link', label: 'Link', type: 'url' },
   { name: 'github', label: 'GitHub URL', type: 'url' },
   { name: 'imageUrl', label: 'Image URL', type: 'url' },
