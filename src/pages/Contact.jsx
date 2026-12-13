@@ -41,7 +41,7 @@ export default function Contact() {
           <ul className="contact-links">
             <li><a href={`mailto:${profile.email}`}><FaEnvelope /> {profile.email}</a></li>
             <li><a href={profile.github} target="_blank" rel="noopener noreferrer"><FaGithub /> github.com/DaltonShort</a></li>
-            <li><a href={profile.linkedin} target="_blank" rel="noopener noreferrer"><FaLinkedin /> linkedin.com/in/daltonshort</a></li>
+            <li><a href={profile.linkedin} target="_blank" rel="noopener noreferrer"><FaLinkedin /> linkedin.com/in/dalton-j-short</a></li>
           </ul>
         </div>
         <form className="card form" onSubmit={onSubmit}>
