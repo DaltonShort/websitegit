@@ -1,7 +1,15 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { FaGithub, FaExternalLinkAlt, FaTimes } from 'react-icons/fa';
 
 export default function ProjectModal({ project, onClose }) {
+  const closeRef = useRef(null);
+
+  useEffect(() => {
+    const opener = document.activeElement;
+    closeRef.current?.focus();
+    return () => opener?.focus?.();
+  }, []);
+
   useEffect(() => {
     const onKey = (e) => e.key === 'Escape' && onClose();
     document.addEventListener('keydown', onKey);
@@ -18,7 +26,7 @@ export default function ProjectModal({ project, onClose }) {
   return (
     <div className="modal-backdrop" onClick={onClose}>
       <div className="modal card" role="dialog" aria-modal="true" aria-label={title} onClick={(e) => e.stopPropagation()}>
-        <button className="modal-close" onClick={onClose} aria-label="Close">
+        <button ref={closeRef} className="modal-close" onClick={onClose} aria-label="Close">
           <FaTimes />
         </button>
         <div className="card-meta">
