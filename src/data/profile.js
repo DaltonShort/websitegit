@@ -8,7 +8,7 @@ export const profile = {
     'Dedicated to building efficient, maintainable systems with a focus on AI integration and clean architecture.',
   email: 'daltonshort2001@gmail.com',
   github: 'https://github.com/DaltonShort',
-  linkedin: 'https://linkedin.com/in/daltonshort',
+  linkedin: 'https://www.linkedin.com/in/dalton-j-short/',
 };
 
 export const skills = [
