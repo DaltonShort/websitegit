@@ -12,7 +12,7 @@ export default function ProjectCard({ project, onOpen }) {
       role="button"
       aria-label={`Open details for ${title}`}
       onClick={() => onOpen(project)}
-      onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), onOpen(project))}
+      onKeyDown={(e) => e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), onOpen(project))}
     >
       {imageUrl && <img className="card-image" src={imageUrl} alt="" loading="lazy" />}
       <div className="card-meta">
