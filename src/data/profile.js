@@ -1,20 +1,20 @@
 export const profile = {
   name: 'Dalton J. Short',
   title: 'Software Engineer',
-  tagline: 'I build reliable full-stack apps, desktop tools and automation — with a growing focus on AI-assisted engineering.',
+  tagline: 'I build full-stack, mobile, and desktop software — focused on clean architecture, reliability, and practical AI-assisted workflows.',
   summary:
-    'Passionate software engineer with expertise in full-stack development, algorithmic problem-solving, and modern engineering workflows. ' +
-    'Experienced in Java, Python, React, and enterprise platforms like ServiceNow. ' +
-    'Dedicated to building efficient, maintainable systems with a focus on AI integration and clean architecture.',
+    'Software engineer with a B.S. in Computer Science and hands-on experience across web, Android, and Windows development. ' +
+    'I work primarily with Java, Kotlin, Python, C#, and React, along with enterprise platforms like ServiceNow. ' +
+    'I like turning messy ideas into well-tested, maintainable tools.',
   email: 'daltonshort2001@gmail.com',
   github: 'https://github.com/DaltonShort',
   linkedin: 'https://www.linkedin.com/in/dalton-j-short/',
 };
 
 export const skills = [
-  { group: 'Languages', items: ['Java', 'Python', 'C#', 'C++', 'JavaScript', 'SQL', 'C'] },
-  { group: 'Frontend', items: ['React', 'Vite', 'HTML & CSS', 'WPF / MVVM', 'Handlebars'] },
-  { group: 'Backend & Data', items: ['Node.js / Express', 'Flask', '.NET 9', 'MongoDB', 'SQLite', 'Firebase', 'EF Core', 'SQLAlchemy'] },
+  { group: 'Languages', items: ['Java', 'Kotlin', 'Python', 'C#', 'C++', 'JavaScript', 'SQL', 'C'] },
+  { group: 'Frontend & Mobile', items: ['React', 'Vite', 'Jetpack Compose', 'Android', 'WPF / MVVM', 'HTML & CSS', 'Handlebars'] },
+  { group: 'Backend & Data', items: ['Node.js / Express', 'Flask', '.NET 9', 'MongoDB', 'SQLite', 'Firebase', 'SQLAlchemy'] },
   { group: 'Practices & Tools', items: ['Clean Architecture', 'TDD', 'JUnit / xUnit / pytest', 'GitHub Actions', 'ServiceNow', 'OpenCV', 'Keras'] },
 ];
 
@@ -23,7 +23,7 @@ export const timeline = [
     period: '2026',
     title: 'Independent projects',
     org: 'Personal',
-    text: 'Building BuildForge (.NET 9 desktop rules engine), PuzzleSolver (computer-vision puzzle agent) and CustomMacro, using agent-assisted, PR-driven workflows.',
+    text: 'Building Clover (Kotlin/Jetpack Compose Android app with P2P Wi-Fi sync), CustoMacro (.NET 9 / WPF Windows macro tool) and PuzzleSolver (computer-vision puzzle agent), using agent-assisted, PR-driven workflows.',
   },
   {
     period: '2026',

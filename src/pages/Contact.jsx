@@ -37,7 +37,7 @@ export default function Contact() {
       <h1 className="page-title">Contact</h1>
       <div className="contact-layout">
         <div>
-          <p className="lead">Reach out for collaborations, questions, or just to say hi.</p>
+          <p className="lead">Reach out about roles, collaborations, or questions — always happy to chat.</p>
           <ul className="contact-links">
             <li><a href={`mailto:${profile.email}`}><FaEnvelope /> {profile.email}</a></li>
             <li><a href={profile.github} target="_blank" rel="noopener noreferrer"><FaGithub /> github.com/DaltonShort</a></li>

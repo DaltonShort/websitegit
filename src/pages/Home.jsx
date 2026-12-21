@@ -9,9 +9,9 @@ import { useState } from 'react';
 
 const featured = projects.filter((p) => p.featured);
 const stats = [
-  { value: projects.length, label: 'Projects' },
+  { value: projects.length, label: 'Public projects' },
   { value: new Set(projects.flatMap((p) => p.tags)).size, label: 'Technologies' },
-  { value: projects.filter((p) => p.github).length, label: 'Public repos' },
+  { value: projects.filter((p) => p.category === 'Personal').length, label: 'Personal builds' },
 ];
 
 export default function Home() {
@@ -29,9 +29,11 @@ export default function Home() {
             <Link to="/projects" className="btn btn-primary">
               View projects <FaArrowRight />
             </Link>
+            <a className="btn btn-ghost" href={profile.linkedin} target="_blank" rel="noopener noreferrer">
+              <FaLinkedin /> LinkedIn
+            </a>
             <Link to="/contact" className="btn btn-ghost">Get in touch</Link>
             <a className="icon-btn" href={profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub"><FaGithub /></a>
-            <a className="icon-btn" href={profile.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><FaLinkedin /></a>
           </div>
           <dl className="stats">
             {stats.map((s) => (
@@ -43,7 +45,7 @@ export default function Home() {
           </dl>
         </div>
         <div className="hero-photo">
-          <img src={headshot} alt={profile.name} width="480" height="480" fetchpriority="high" />
+          <img src={headshot} alt={profile.name} width="480" height="480" fetchPriority="high" />
         </div>
       </section>
 
@@ -93,9 +95,14 @@ export default function Home() {
       </section>
 
       <section className="section container cta card">
-        <h2>Let&apos;s build something.</h2>
-        <p className="muted">Open to collaborations, questions and new opportunities.</p>
-        <Link to="/contact" className="btn btn-primary">Contact me</Link>
+        <h2>Let&apos;s connect.</h2>
+        <p className="muted">Open to software engineering roles, collaborations, and good conversations.</p>
+        <div className="cta-actions">
+          <Link to="/contact" className="btn btn-primary">Contact me</Link>
+          <a className="btn btn-ghost" href={profile.linkedin} target="_blank" rel="noopener noreferrer">
+            <FaLinkedin /> LinkedIn
+          </a>
+        </div>
       </section>
 
       {selected && <ProjectModal project={selected} onClose={() => setSelected(null)} />}
