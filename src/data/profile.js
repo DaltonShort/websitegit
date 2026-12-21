@@ -1,11 +1,11 @@
 export const profile = {
   name: 'Dalton J. Short',
   title: 'Software Engineer',
-  tagline: 'I build reliable full-stack, mobile and desktop apps — with a growing focus on AI-assisted engineering.',
+  tagline: 'I build full-stack, mobile, and desktop software — focused on clean architecture, reliability, and practical AI-assisted workflows.',
   summary:
-    'Passionate software engineer with expertise in full-stack development, algorithmic problem-solving, and modern engineering workflows. ' +
-    'Experienced in Java, Kotlin, Python, C#, React, and enterprise platforms like ServiceNow. ' +
-    'Dedicated to building efficient, maintainable systems with a focus on AI integration and clean architecture.',
+    'Software engineer with a B.S. in Computer Science and hands-on experience across web, Android, and Windows development. ' +
+    'I work primarily with Java, Kotlin, Python, C#, and React, along with enterprise platforms like ServiceNow. ' +
+    'I like turning messy ideas into well-tested, maintainable tools.',
   email: 'daltonshort2001@gmail.com',
   github: 'https://github.com/DaltonShort',
   linkedin: 'https://www.linkedin.com/in/dalton-j-short/',

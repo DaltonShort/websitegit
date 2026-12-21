@@ -6,7 +6,6 @@ import { useAuth } from '../hooks/authContext';
 const links = [
   { to: '/', label: 'Home', end: true },
   { to: '/projects', label: 'Projects' },
-  { to: '/miscellaneous', label: 'Miscellaneous' },
   { to: '/contact', label: 'Contact' },
 ];
 
@@ -37,13 +36,15 @@ export default function Navbar() {
             </NavLink>
           ))}
           {isAdmin && (
-            <NavLink to="/admin-projects" onClick={close}>
-              Admin
-            </NavLink>
+            <>
+              <NavLink to="/admin-projects" onClick={close}>
+                Admin
+              </NavLink>
+              <NavLink to="/login" className="nav-login" onClick={close}>
+                Account
+              </NavLink>
+            </>
           )}
-          <NavLink to="/login" className="nav-login" onClick={close}>
-            {isAdmin ? 'Account' : 'Login'}
-          </NavLink>
         </nav>
       </div>
     </header>
