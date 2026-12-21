@@ -19,7 +19,7 @@ export default function Projects() {
 
   const all = useMemo(() => {
     const titles = new Set(projects.map((p) => p.title.toLowerCase()));
-    const extra = items.filter((p) => p.title && !titles.has(p.title.toLowerCase())).map(normalize);
+    const extra = items.filter((p) => p.title && !p.private && !titles.has(p.title.toLowerCase())).map(normalize);
     return [...projects, ...extra];
   }, [items]);
 
@@ -34,8 +34,7 @@ export default function Projects() {
     <section className="section container page">
       <h1 className="page-title">Projects</h1>
       <p className="lead">
-        Personal builds, professional training and academic work. Projects marked private live in private repositories; ask
-        me if you&apos;d like a walkthrough.
+        Public personal builds, professional training and academic work.
       </p>
       <div className="toolbar">
         <div className="filters" role="tablist">

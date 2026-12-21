@@ -59,7 +59,6 @@ export default function ProjectModal({ project, onClose }) {
               <FaExternalLinkAlt /> {linkLabel || 'Open live'}
             </a>
           )}
-          {project.private && <span className="muted">Source is in a private repository.</span>}
         </div>
       </div>
     </div>

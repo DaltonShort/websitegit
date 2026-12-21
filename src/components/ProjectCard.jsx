@@ -1,4 +1,4 @@
-import { FaGithub, FaExternalLinkAlt, FaLock } from 'react-icons/fa';
+import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
 
 const stop = (e) => e.stopPropagation();
 
@@ -36,11 +36,6 @@ export default function ProjectCard({ project, onOpen }) {
           <a href={link} target="_blank" rel="noopener noreferrer" onClick={stop}>
             <FaExternalLinkAlt /> {linkLabel || 'Live'}
           </a>
-        )}
-        {project.private && (
-          <span className="muted">
-            <FaLock /> Private repo
-          </span>
         )}
       </div>
     </article>

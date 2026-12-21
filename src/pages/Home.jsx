@@ -9,9 +9,9 @@ import { useState } from 'react';
 
 const featured = projects.filter((p) => p.featured);
 const stats = [
-  { value: projects.length, label: 'Projects' },
+  { value: projects.length, label: 'Public projects' },
   { value: new Set(projects.flatMap((p) => p.tags)).size, label: 'Technologies' },
-  { value: projects.filter((p) => p.github).length, label: 'Public repos' },
+  { value: projects.filter((p) => p.category === 'Personal').length, label: 'Personal builds' },
 ];
 
 export default function Home() {
